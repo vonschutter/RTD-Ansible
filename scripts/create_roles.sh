@@ -39,7 +39,7 @@
 #::
 #:: Behavior:     - Determines the repository roles/ path from this script's
 #::                 location.
-#::               - Downloads _rtd_recipies.info from the RTD-Setup repository.
+#::               - Downloads _rtd_recipies.info from the RTD-Core-Admin-Tools repository.
 #::               - Extracts recipe function bodies without sourcing the recipe
 #::                 file.
 #::               - Creates roles/<role>/tasks/main.yml,
@@ -67,7 +67,7 @@ shopt -s extglob
 
 SCRIPT_DIR="$( cd "$( dirname "${BASH_SOURCE[0]}" )" && pwd )"
 # Constants
-RECIPE_URL="https://raw.githubusercontent.com/vonschutter/RTD-Setup/main/core/_rtd_recipies.info"
+RECIPE_URL="https://raw.githubusercontent.com/vonschutter/RTD-Core-Admin-Tools/main/core/_rtd_recipies.info"
 ROLE_BASE="${SCRIPT_DIR}/../roles"
 GREEN='\033[0;32m'
 YELLOW='\033[1;33m'
